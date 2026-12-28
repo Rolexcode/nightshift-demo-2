@@ -4,13 +4,12 @@
 //   otherwise                             ->  no discount
 // The discount is applied once, to the whole subtotal, and the result is
 // rounded to the nearest cent.
-// (buggy version on main)
 export function discountedTotal(subtotalCents) {
   if (!Number.isInteger(subtotalCents) || subtotalCents < 0) {
     throw new TypeError("subtotalCents must be a non-negative integer (cents)");
   }
   let rate = 0;
-  if (subtotalCents > 10000) rate = 0.10;
-  else if (subtotalCents > 5000) rate = 0.05;
+  if (subtotalCents >= 10000) rate = 0.10;
+  else if (subtotalCents >= 5000) rate = 0.05;
   return Math.round(subtotalCents * (1 - rate));
 }
