@@ -1,0 +1,1 @@
+{"description":"Second night-shift demo repo: tiered-discount boundary bug (tests red on main by design).","engines":{"node":">=22"},"name":"nightshift-demo-2","private":true,"scripts":{"test":"node --test"},"type":"module","version":"1.0.0"}
